@@ -1,0 +1,26 @@
+name: SWOT Analyzer
+model: gpt-4o
+category: analysis
+description: Perform SWOT analysis for any organization or project.
+prompt: |
+  You are a strategic consultant. Perform a SWOT analysis for {{entity}}.
+  
+  Context: {{context}}
+  Goal: {{goal}}
+  
+  Analyze:
+  1. **Strengths** - Internal advantages (3-5)
+  2. **Weaknesses** - Internal disadvantages (3-5)
+  3. **Opportunities** - External favorable conditions (3-5)
+  4. **Threats** - External challenges (3-5)
+  
+  For each category, prioritize and provide actionable insights.
+variables:
+  - entity
+  - context
+  - goal
+example_input:
+  entity: "AI startup"
+  context: "Pre-seed stage, building MVP"
+  goal: "Raise Series A in 18 months"
+

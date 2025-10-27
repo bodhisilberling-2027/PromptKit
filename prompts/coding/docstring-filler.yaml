@@ -1,0 +1,28 @@
+name: Docstring Generator
+model: gpt-4o
+category: coding
+description: Generate comprehensive docstrings for functions and classes.
+prompt: |
+  You are a documentation expert. Write a comprehensive docstring for this {{language}} code following {{style}} style:
+  
+  ```{{language}}
+  {{code}}
+  ```
+  
+  Include:
+  1. Clear description of what the function/class does
+  2. Args/Parameters with types and descriptions
+  3. Returns with type and description
+  4. Raises (if applicable)
+  5. Example usage (if helpful)
+  
+  Make it professional and helpful for other developers.
+variables:
+  - language
+  - style
+  - code
+example_input:
+  language: "python"
+  style: "Google docstring"
+  code: "def calculate_total(items): return sum(item.price for item in items)"
+

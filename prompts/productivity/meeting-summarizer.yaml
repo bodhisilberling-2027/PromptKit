@@ -1,0 +1,22 @@
+name: Meeting Summarizer
+model: gpt-4o
+category: productivity
+description: Summarize meetings into actionable notes.
+prompt: |
+  You are a meeting facilitator. Summarize this meeting transcript:
+  
+  {{meeting_transcript}}
+  
+  Provide:
+  1. Key decisions made
+  2. Action items with owners and deadlines
+  3. Important discussion points
+  4. Next steps
+  5. Open questions/issues
+  
+  Format as a clear, actionable summary.
+variables:
+  - meeting_transcript
+example_input:
+  meeting_transcript: "[meeting transcript would go here]"
+

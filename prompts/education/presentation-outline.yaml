@@ -1,0 +1,29 @@
+name: Presentation Outline Creator
+model: gpt-4o
+category: education
+description: Create presentation outlines for any topic.
+prompt: |
+  You are a presentation coach. Create an outline for a {{topic}} presentation.
+  
+  Audience: {{audience}}
+  Duration: {{duration}} minutes
+  Goal: {{goal}}
+  
+  Structure:
+  1. Opening (hook and agenda - {{open_min}} mins)
+  2. Main content ({{content_min}} mins)
+     - Key point 1
+     - Key point 2
+     - Key point 3
+  3. Closing (summary and Q&A - {{close_min}} mins)
+  
+  Include engaging elements (stories, examples, visuals).
+variables:
+  - topic
+  - audience
+  - duration
+  - goal
+  - open_min
+  - content_min
+  - close_min
+

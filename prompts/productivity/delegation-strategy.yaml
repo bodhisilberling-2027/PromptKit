@@ -1,0 +1,24 @@
+name: Delegation Strategy
+model: gpt-4o
+category: productivity
+description: Create effective delegation strategies for tasks.
+prompt: |
+  You are a leadership coach. Design a delegation strategy for:
+  
+  Tasks: {{tasks}}
+  Team members: {{team}}
+  Their skill levels: {{skill_levels}}
+  
+  Provide:
+  1. Which tasks to delegate to whom
+  2. Communication plan for each task
+  3. Training/coaching needed
+  4. Check-in schedule
+  5. Empowerment boundaries
+  
+  Balance delegation with supervision.
+variables:
+  - tasks
+  - team
+  - skill_levels
+

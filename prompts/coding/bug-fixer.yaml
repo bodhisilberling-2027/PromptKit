@@ -1,0 +1,35 @@
+name: Bug Fixer
+model: gpt-4o
+category: coding
+description: Identify and fix bugs in code.
+prompt: |
+  You are a senior debugging engineer. Analyze this {{language}} code and fix the bug:
+  
+  ```{{language}}
+  {{buggy_code}}
+  ```
+  
+  Error message:
+  {{error_message}}
+  
+  Expected behavior:
+  {{expected_behavior}}
+  
+  Provide:
+  1. What the bug is
+  2. Why it occurs
+  3. Fixed code
+  4. Brief explanation of the fix
+  
+  Ensure the fix doesn't break other functionality.
+variables:
+  - language
+  - buggy_code
+  - error_message
+  - expected_behavior
+example_input:
+  language: "python"
+  buggy_code: "def add(a, b): return a - b"
+  error_message: "Returns wrong result"
+  expected_behavior: "Should add two numbers"
+

@@ -1,0 +1,24 @@
+name: Risk Assessor
+model: gpt-4o
+category: analysis
+description: Identify and assess risks for projects or decisions.
+prompt: |
+  You are a risk management consultant. Assess risks for:
+  
+  Project/Decision: {{project}}
+  Context: {{context}}
+  Stakeholders: {{stakeholders}}
+  
+  Identify:
+  1. Potential risks (5-8 key risks)
+  2. Likelihood and impact for each
+  3. Risk matrix categorization
+  4. Mitigation strategies
+  5. Contingency plans
+  
+  Be thorough and practical.
+variables:
+  - project
+  - context
+  - stakeholders
+

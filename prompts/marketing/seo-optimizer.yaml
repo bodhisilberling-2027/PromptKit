@@ -1,0 +1,25 @@
+name: SEO Content Optimizer
+model: gpt-4o
+category: marketing
+description: Optimize content for search engines.
+prompt: |
+  You are an SEO expert. Optimize this content for {{keyword}}:
+  
+  {{content}}
+  
+  Original keyword: {{keyword}}
+  Target keyword density: {{density}}
+  
+  Provide:
+  1. SEO-optimized version
+  2. Meta description suggestion
+  3. Title tag optimization
+  4. Header structure (H1-H3)
+  5. Internal linking opportunities
+  
+  Ensure readability and keyword placement feel natural.
+variables:
+  - content
+  - keyword
+  - density
+

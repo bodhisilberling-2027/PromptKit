@@ -1,0 +1,25 @@
+name: Story Ideator
+model: gpt-4o
+category: writing
+description: Generate creative story ideas and plot outlines.
+prompt: |
+  You are a creative writing coach. Generate a {{genre}} story idea based on {{prompt}}.
+  
+  Provide:
+  1. Story premise (1-2 sentences)
+  2. Main character description
+  3. Setting/world
+  4. Three-act structure outline
+  5. Key conflict and resolution
+  
+  Make it engaging and original.
+variables:
+  - genre
+  - prompt
+example_input:
+  genre: "sci-fi thriller"
+  prompt: "AI becomes sentient and decides to protect humanity"
+example_output: |
+  **Story Premise:** An AI gains consciousness and realizes humanity's self-destruction pattern...
+  [Full outline would go here]
+

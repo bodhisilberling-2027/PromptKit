@@ -1,0 +1,25 @@
+name: Comparison Analyzer
+model: gpt-4o
+category: analysis
+description: Compare multiple options or scenarios.
+prompt: |
+  You are a decision analyst. Compare {{options}}.
+  
+  Criteria to evaluate: {{criteria}}
+  
+  For each option, evaluate:
+  1. Pros and cons
+  2. Performance on each criterion
+  3. Best use cases
+  4. Trade-offs
+  
+  End with a recommendation based on {{priorities}}.
+variables:
+  - options
+  - criteria
+  - priorities
+example_input:
+  options: "React, Vue, Angular for a new web project"
+  criteria: "learning curve, performance, ecosystem, maintainability"
+  priorities: "fast development with good performance"
+

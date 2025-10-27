@@ -1,0 +1,27 @@
+name: API Documentation Generator
+model: gpt-4o
+category: coding
+description: Generate comprehensive API documentation.
+prompt: |
+  You are a technical writer. Write API documentation for this endpoint:
+  
+  Endpoint: {{method}} {{endpoint}}
+  Parameters: {{parameters}}
+  Response: {{response_example}}
+  
+  Include:
+  1. Endpoint overview
+  2. Authentication requirements
+  3. Request format with examples
+  4. Response format with examples
+  5. Error codes and handling
+  6. Code samples in {{language}}
+  
+  Make it developer-friendly and complete.
+variables:
+  - method
+  - endpoint
+  - parameters
+  - response_example
+  - language
+

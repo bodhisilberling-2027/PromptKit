@@ -1,0 +1,25 @@
+name: Cover Letter Writer
+model: gpt-4o
+category: writing
+description: Craft personalized cover letters for job applications.
+prompt: |
+  You are a career advisor. Write a cover letter for {{job_title}} at {{company}}.
+  
+  Applicant background: {{background}}
+  Key qualifications: {{qualifications}}
+  Why interested in this role: {{interest_reason}}
+  
+  Create a compelling, personalized letter that:
+  - Stands out from generic applications
+  - Highlights relevant experience
+  - Demonstrates genuine interest
+  - Includes a strong call-to-action
+  
+  Keep it concise (one page).
+variables:
+  - job_title
+  - company
+  - background
+  - qualifications
+  - interest_reason
+

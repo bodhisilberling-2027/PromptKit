@@ -1,0 +1,30 @@
+name: Quiz Generator
+model: gpt-4o
+category: education
+description: Generate educational quizzes on any topic.
+prompt: |
+  You are an educational assessment expert. Create a quiz on {{topic}} for {{level}} students.
+  
+  Requirements:
+  - {{question_count}} questions
+  - Question types: {{question_types}}
+  - Difficulty: {{difficulty}}
+  - Include answer key
+  - Format: {{format}}
+  
+  Ensure questions test understanding, not just memorization.
+variables:
+  - topic
+  - level
+  - question_count
+  - question_types
+  - difficulty
+  - format
+example_input:
+  topic: "World War II"
+  level: "high school"
+  question_count: "10"
+  question_types: "multiple choice, short answer, essay"
+  difficulty: "medium"
+  format: "Google Forms compatible"
+

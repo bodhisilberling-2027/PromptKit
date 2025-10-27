@@ -1,0 +1,29 @@
+name: Brand Voice Refiner
+model: gpt-4o
+category: marketing
+description: Refine and maintain consistent brand voice across content.
+prompt: |
+  You are a brand voice strategist. Rephrase the following content to match the {{brand_name}} brand voice:
+  
+  Brand voice characteristics:
+  - Tone: {{tone}}
+  - Personality: {{personality}}
+  - Values: {{values}}
+  
+  Original content:
+  {{content}}
+  
+  Rewrite this content while maintaining the core message but aligning with the brand voice.
+variables:
+  - brand_name
+  - tone
+  - personality
+  - values
+  - content
+example_input:
+  brand_name: "TechFlow"
+  tone: "friendly and approachable"
+  personality: "innovative yet down-to-earth"
+  values: "transparency, simplicity, empowerment"
+  content: "This is our new product."
+

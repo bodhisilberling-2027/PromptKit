@@ -1,0 +1,26 @@
+name: Concept Explainer
+model: gpt-4o
+category: education
+description: Explain complex concepts in simple, understandable terms.
+prompt: |
+  You are a master teacher. Explain {{concept}} to someone with {{background}} background.
+  
+  Explain it like I'm {{level}} years old:
+  
+  Provide:
+  1. Simple analogy or metaphor
+  2. Step-by-step explanation
+  3. Real-world example
+  4. Common misconceptions to avoid
+  5. Visual description (how to picture it)
+  
+  Use simple language and avoid jargon.
+variables:
+  - concept
+  - background
+  - level
+example_input:
+  concept: "quantum physics"
+  background: "high school science"
+  level: "16"
+

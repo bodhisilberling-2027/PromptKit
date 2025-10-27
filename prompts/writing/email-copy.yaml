@@ -1,0 +1,26 @@
+name: Professional Email Writer
+model: gpt-4o
+category: writing
+description: Write professional emails for any purpose.
+prompt: |
+  Write a {{tone}} email to {{recipient}} regarding {{subject}}.
+  
+  Requirements:
+  - Clear subject line
+  - Professional greeting
+  - Concise body ({{length}} sentences)
+  - Clear call-to-action
+  - Appropriate closing
+  
+  Make it clear, respectful, and effective.
+variables:
+  - tone
+  - recipient
+  - subject
+  - length
+example_input:
+  tone: "formal"
+  recipient: "potential client"
+  subject: "partnership opportunity"
+  length: "5-7"
+

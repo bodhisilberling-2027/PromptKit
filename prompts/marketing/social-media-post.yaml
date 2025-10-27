@@ -1,0 +1,33 @@
+name: Social Media Post Creator
+model: gpt-4o
+category: marketing
+description: Create engaging social media posts for any platform.
+prompt: |
+  You are a social media expert. Create a {{platform}} post about {{topic}}.
+  
+  Requirements:
+  - Platform: {{platform}}
+  - Hook within first {{hook_chars}} characters
+  - Engage {{audience}} with {{style}} style
+  - Include a call-to-action
+  - Add relevant hashtags ({{hashtag_count}} tags)
+  - Character limit: {{char_limit}}
+  
+  Make it authentic, engaging, and shareable.
+variables:
+  - platform
+  - topic
+  - audience
+  - style
+  - hook_chars
+  - hashtag_count
+  - char_limit
+example_input:
+  platform: "Twitter/X"
+  topic: "announcing our new feature"
+  audience: "developers and tech enthusiasts"
+  style: "enthusiastic but professional"
+  hook_chars: "140"
+  hashtag_count: "3"
+  char_limit: "280"
+

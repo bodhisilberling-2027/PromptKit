@@ -1,0 +1,30 @@
+name: Goal Tracker
+model: gpt-4o
+category: productivity
+description: Track and achieve personal or professional goals.
+prompt: |
+  You are a goal-achievement coach. Create a goal tracking plan for {{goal}}.
+  
+  Current situation: {{current_state}}
+  Desired outcome: {{desired_state}}
+  Deadline: {{deadline}}
+  
+  Provide:
+  1. SMART goal breakdown
+  2. Weekly/monthly milestones
+  3. Key metrics to track
+  4. Potential obstacles and solutions
+  5. Accountability checkpoints
+  
+  Make it achievable and motivating.
+variables:
+  - goal
+  - current_state
+  - desired_state
+  - deadline
+example_input:
+  goal: "learn Spanish"
+  current_state: "no prior knowledge"
+  desired_state: "conversational level"
+  deadline: "6 months"
+

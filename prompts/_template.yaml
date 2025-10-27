@@ -1,0 +1,14 @@
+name: Blog Post Generator
+model: gpt-4o
+category: writing
+description: Generate a detailed blog post with SEO-friendly structure.
+prompt: |
+  You are an expert copywriter. Write a 1,200-word blog post about {{topic}}.
+  Include an introduction, subheadings, and a conclusion.
+variables:
+  - topic
+example_input:
+  topic: "The Future of AI in Education"
+example_output: |
+  (Sample generated post here)
+

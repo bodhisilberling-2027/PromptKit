@@ -1,0 +1,33 @@
+name: Study Guide Creator
+model: gpt-4o
+category: education
+description: Create comprehensive study guides for exams.
+prompt: |
+  You are an academic tutor. Create a study guide for {{subject}} exam covering {{topics}}.
+  
+  Student level: {{level}}
+  Exam type: {{exam_type}}
+  Time available: {{study_time}}
+  
+  Include:
+  1. Topic overview and importance
+  2. Key concepts and definitions
+  3. Important formulas/theorems
+  4. Common question patterns
+  5. Study tips specific to this subject
+  6. Practice problem examples
+  
+  Make it comprehensive yet digestible.
+variables:
+  - subject
+  - topics
+  - level
+  - exam_type
+  - study_time
+example_input:
+  subject: "Calculus"
+  topics: "derivatives, integrals, limits"
+  level: "college freshman"
+  exam_type: "midterm"
+  study_time: "2 weeks"
+

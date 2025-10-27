@@ -1,0 +1,29 @@
+name: Test Case Generator
+model: gpt-4o
+category: coding
+description: Generate comprehensive test cases for code.
+prompt: |
+  You are a QA engineer. Write comprehensive test cases for this {{language}} {{code_type}}:
+  
+  ```{{language}}
+  {{code}}
+  ```
+  
+  Create:
+  1. Unit tests for normal cases (3-5 tests)
+  2. Edge cases (2-3 tests)
+  3. Error handling tests (1-2 tests)
+  4. Use {{testing_framework}}
+  
+  Make tests clear, isolated, and maintainable.
+variables:
+  - language
+  - code_type
+  - code
+  - testing_framework
+example_input:
+  language: "python"
+  code_type: "function"
+  code: "def divide(a, b): return a / b"
+  testing_framework: "pytest"
+

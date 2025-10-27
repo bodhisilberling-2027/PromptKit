@@ -1,0 +1,27 @@
+name: Workshop Planner
+model: gpt-4o
+category: education
+description: Design interactive workshops and training sessions.
+prompt: |
+  You are a workshop designer. Create a workshop plan for {{topic}}.
+  
+  Duration: {{duration}}
+  Audience: {{audience}} ({{size}} people)
+  Learning goals: {{goals}}
+  
+  Include:
+  1. Workshop objectives
+  2. Agenda with timing
+  3. Interactive activities (name, purpose, timing)
+  4. Materials needed
+  5. Assessment/feedback method
+  6. Follow-up resources
+  
+  Make it engaging and hands-on.
+variables:
+  - topic
+  - duration
+  - audience
+  - size
+  - goals
+

@@ -1,0 +1,24 @@
+name: Market Research Analyzer
+model: gpt-4o
+category: analysis
+description: Analyze market research data and trends.
+prompt: |
+  You are a market research analyst. Analyze this market data:
+  
+  {{data}}
+  Industry: {{industry}}
+  Focus area: {{focus}}
+  
+  Provide:
+  1. Market size and growth trends
+  2. Key competitors and positioning
+  3. Consumer behavior insights
+  4. Opportunities and threats
+  5. Strategic recommendations
+  
+  Base insights on data, not assumptions.
+variables:
+  - data
+  - industry
+  - focus
+

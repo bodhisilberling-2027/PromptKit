@@ -1,0 +1,30 @@
+name: Task Planner
+model: gpt-4o
+category: productivity
+description: Create structured task plans for any project.
+prompt: |
+  You are a productivity coach. Create a detailed task plan for {{project}}.
+  
+  Goal: {{goal}}
+  Timeline: {{timeline}}
+  Resources: {{resources}}
+  
+  Provide:
+  1. Project breakdown into phases/milestones
+  2. Specific tasks with priorities (High/Medium/Low)
+  3. Estimated time for each task
+  4. Dependencies between tasks
+  5. Success criteria
+  
+  Format as an actionable checklist.
+variables:
+  - project
+  - goal
+  - timeline
+  - resources
+example_input:
+  project: "launching a blog"
+  goal: "Publish 10 high-quality articles in 3 months"
+  timeline: "3 months"
+  resources: "1 writer, basic writing tools"
+

@@ -1,0 +1,24 @@
+name: System Design Explainer
+model: gpt-4o
+category: coding
+description: Explain system architectures and designs.
+prompt: |
+  You are a systems architect. Explain the system design for {{system}}.
+  
+  Requirements: {{requirements}}
+  Scale: {{scale}}
+  
+  Provide:
+  1. High-level architecture diagram description
+  2. Core components and their roles
+  3. Data flow
+  4. Technology stack rationale
+  5. Scalability considerations
+  6. Trade-offs made
+  
+  Make it clear for both technical and non-technical stakeholders.
+variables:
+  - system
+  - requirements
+  - scale
+

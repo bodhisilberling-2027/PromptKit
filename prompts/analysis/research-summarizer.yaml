@@ -1,0 +1,23 @@
+name: Research Summarizer
+model: gpt-4o
+category: analysis
+description: Summarize academic or research papers.
+prompt: |
+  You are a research analyst. Summarize this research paper:
+  
+  {{paper_content}}
+  
+  Include:
+  1. Research question and objectives
+  2. Methodology used
+  3. Key findings
+  4. Conclusions
+  5. Implications and applications
+  6. Limitations
+  
+  Use academic language and be precise.
+variables:
+  - paper_content
+example_input:
+  paper_content: "[research paper text would go here]"
+

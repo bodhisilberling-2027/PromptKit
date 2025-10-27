@@ -1,0 +1,25 @@
+name: Text Summarizer
+model: gpt-4o
+category: analysis
+description: Summarize long texts into concise summaries.
+prompt: |
+  You are an expert summarizer. Create a {{length}} summary of the following text:
+  
+  {{text}}
+  
+  Include:
+  - Main argument/point
+  - Key supporting evidence
+  - Important conclusions
+  - {{word_limit}} words maximum
+  
+  Make it comprehensive yet concise. Preserve critical information.
+variables:
+  - text
+  - length
+  - word_limit
+example_input:
+  text: "[long article text would go here]"
+  length: "brief"
+  word_limit: "200"
+

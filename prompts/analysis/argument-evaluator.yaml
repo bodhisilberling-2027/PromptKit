@@ -1,0 +1,25 @@
+name: Argument Evaluator
+model: gpt-4o
+category: analysis
+description: Evaluate the strength and logic of arguments.
+prompt: |
+  You are a critical thinking expert. Analyze and evaluate this argument:
+  
+  Argument: {{argument}}
+  Evidence provided: {{evidence}}
+  
+  Assess:
+  1. Logical structure (validity)
+  2. Strength of evidence
+  3. Assumptions made
+  4. Potential counterarguments
+  5. Overall soundness (weak/medium/strong)
+  
+  Be objective and thorough.
+variables:
+  - argument
+  - evidence
+example_input:
+  argument: "Remote work increases productivity"
+  evidence: "Studies show 20% increase in output"
+

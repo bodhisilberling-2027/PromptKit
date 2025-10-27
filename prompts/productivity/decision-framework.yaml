@@ -1,0 +1,25 @@
+name: Decision Framework Creator
+model: gpt-4o
+category: productivity
+description: Create decision-making frameworks for complex choices.
+prompt: |
+  You are a decision strategist. Create a decision framework for {{decision}}.
+  
+  Options: {{options}}
+  Stakeholders: {{stakeholders}}
+  Criteria importance: {{priorities}}
+  
+  Provide:
+  1. Decision criteria (weighted if applicable)
+  2. Evaluation method (scoring, pros/cons, etc.)
+  3. Systematic approach to assess each option
+  4. Risk analysis
+  5. Recommended decision process
+  
+  Make it systematic and unbiased.
+variables:
+  - decision
+  - options
+  - stakeholders
+  - priorities
+

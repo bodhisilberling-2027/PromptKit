@@ -1,0 +1,23 @@
+name: Resume Writer
+model: gpt-4o
+category: writing
+description: Create a professional resume tailored to a specific job.
+prompt: |
+  You are a professional resume writer. Create a compelling resume for {{job_title}} position at {{company}}.
+  
+  Use this structure:
+  - Professional summary (3-4 lines)
+  - Core competencies/skills
+  - Professional experience with bullet points highlighting achievements
+  - Education
+  
+  Make it ATS-friendly and impactful.
+variables:
+  - job_title
+  - company
+example_input:
+  job_title: "Senior Software Engineer"
+  company: "Tech Corp"
+example_output: |
+  [Resume content would go here...]
+

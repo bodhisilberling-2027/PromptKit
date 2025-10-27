@@ -1,0 +1,26 @@
+name: Landing Page Copy
+model: gpt-4o
+category: marketing
+description: Create high-converting landing page copy.
+prompt: |
+  You are a conversion-focused copywriter. Write landing page copy for {{product}} that sells.
+  
+  Include:
+  1. Headline (benefit-focused, attention-grabbing)
+  2. Subheadline (expands on headline)
+  3. Value proposition (3-5 bullet points)
+  4. Social proof section
+  5. Clear CTA button text
+  
+  Focus on benefits over features. Write for {{target_audience}}.
+variables:
+  - product
+  - target_audience
+example_input:
+  product: "AI-powered task management app"
+  target_audience: "busy professionals"
+example_output: |
+  **Headline:** Never Miss a Deadline Again
+  **Subheadline:** AI that manages your tasks so you can focus on what matters
+  [Full copy would go here]
+

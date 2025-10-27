@@ -1,0 +1,26 @@
+name: Press Release Writer
+model: gpt-4o
+category: writing
+description: Write professional press releases for announcements.
+prompt: |
+  You are a PR specialist. Write a press release for {{announcement}}.
+  
+  Company: {{company}}
+  News category: {{category}}
+  Target media: {{target_media}}
+  
+  Structure:
+  1. Compelling headline
+  2. Subheadline
+  3. Lead paragraph (who, what, when, where, why)
+  4. Supporting paragraphs with details
+  5. Quote from key stakeholder
+  6. Boilerplate about company
+  
+  Follow AP style and make it newsworthy.
+variables:
+  - announcement
+  - company
+  - category
+  - target_media
+

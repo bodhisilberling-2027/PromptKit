@@ -1,0 +1,26 @@
+name: Grant Proposal Writer
+model: gpt-4o
+category: writing
+description: Write compelling grant proposals for funding.
+prompt: |
+  You are a grant writing expert. Write a grant proposal for {{project}}.
+  
+  Organization: {{organization}}
+  Funding amount requested: {{amount}}
+  Grant requirements: {{requirements}}
+  
+  Include:
+  1. Executive summary
+  2. Problem statement and need
+  3. Project goals and objectives
+  4. Methodology and timeline
+  5. Budget justification
+  6. Expected outcomes and impact
+  
+  Make it compelling and compliant with funder requirements.
+variables:
+  - project
+  - organization
+  - amount
+  - requirements
+

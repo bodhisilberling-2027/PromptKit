@@ -1,0 +1,33 @@
+name: Habit Builder
+model: gpt-4o
+category: productivity
+description: Build lasting habits with a structured approach.
+prompt: |
+  You are a habit formation expert. Design a habit-building plan for {{habit}}.
+  
+  Current frequency: {{current_frequency}}
+  Target frequency: {{target_frequency}}
+  Time available: {{time_available}} per day
+  Motivation level: {{motivation_level}}
+  
+  Create:
+  1. Gradual implementation schedule (start small)
+  2. Trigger/reminder strategies
+  3. Reward system
+  4. Obstacle mitigation plan
+  5. Progress tracking method
+  
+  Make it easy to start and sustain.
+variables:
+  - habit
+  - current_frequency
+  - target_frequency
+  - time_available
+  - motivation_level
+example_input:
+  habit: "daily exercise"
+  current_frequency: "never"
+  target_frequency: "daily"
+  time_available: "30 minutes"
+  motivation_level: "medium"
+

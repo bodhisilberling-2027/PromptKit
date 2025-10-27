@@ -1,0 +1,34 @@
+name: Lesson Plan Creator
+model: gpt-4o
+category: education
+description: Create comprehensive lesson plans for any subject.
+prompt: |
+  You are an educational designer. Create a lesson plan for {{subject}} on the topic of {{topic}}.
+  
+  Student level: {{level}}
+  Duration: {{duration}}
+  Learning objectives: {{objectives}}
+  
+  Include:
+  1. Learning objectives (3-5 specific outcomes)
+  2. Warm-up/Opening activity
+  3. Main content delivery method
+  4. Guided practice exercise
+  5. Independent practice
+  6. Assessment/Check for understanding
+  7. Closing/summary
+  
+  Make it engaging and effective.
+variables:
+  - subject
+  - topic
+  - level
+  - duration
+  - objectives
+example_input:
+  subject: "Science"
+  topic: "photosynthesis"
+  level: "middle school"
+  duration: "45 minutes"
+  objectives: "Understand how plants make food, identify key components"
+

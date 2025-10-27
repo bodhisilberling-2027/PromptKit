@@ -1,0 +1,28 @@
+name: Essay Outline Creator
+model: gpt-4o
+category: education
+description: Create structured essay outlines.
+prompt: |
+  You are a writing tutor. Create an essay outline for {{essay_type}} on {{topic}}.
+  
+  Essay type: {{essay_type}}
+  Thesis: {{thesis}}
+  Length: {{length}} words
+  
+  Include:
+  1. Introduction (hook, context, thesis)
+  2. Body paragraphs (2-3 points with evidence)
+  3. Conclusion (restate thesis, summarize, broader implications)
+  
+  Ensure logical flow and strong argumentation.
+variables:
+  - essay_type
+  - topic
+  - thesis
+  - length
+example_input:
+  essay_type: "argumentative"
+  topic: "impact of social media on teenagers"
+  thesis: "Social media has both positive and negative impacts on teen mental health"
+  length: "1000"
+

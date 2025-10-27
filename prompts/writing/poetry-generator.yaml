@@ -1,0 +1,24 @@
+name: Poetry Generator
+model: gpt-4o
+category: writing
+description: Generate original poetry in various styles.
+prompt: |
+  You are a talented poet. Write a {{style}} poem about {{theme}}.
+  
+  Requirements:
+  - Use {{rhyme_scheme}} rhyme scheme
+  - {{length}} lines
+  - Include vivid imagery and emotion
+  
+  Make it beautiful and memorable.
+variables:
+  - style
+  - theme
+  - rhyme_scheme
+  - length
+example_input:
+  style: "sonnet"
+  theme: "love and loss"
+  rhyme_scheme: "ABAB CDCD EFEF GG"
+  length: "14"
+

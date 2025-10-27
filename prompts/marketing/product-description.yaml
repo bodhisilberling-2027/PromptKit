@@ -1,0 +1,28 @@
+name: Product Description Writer
+model: gpt-4o
+category: marketing
+description: Write compelling product descriptions that convert.
+prompt: |
+  You are an e-commerce copywriter. Write a compelling product description for {{product}}.
+  
+  Structure:
+  1. Opening hook (1 sentence)
+  2. Key benefits (3-4 bullets)
+  3. Feature highlights (2-3 sentences)
+  4. Social proof indicator
+  5. Closing with urgency (optional)
+  
+  Target: {{target_audience}}
+  Tone: {{tone}}
+  Length: ~{{word_count}} words
+variables:
+  - product
+  - target_audience
+  - tone
+  - word_count
+example_input:
+  product: "wireless noise-cancelling headphones"
+  target_audience: "professionals who work remotely"
+  tone: "premium and professional"
+  word_count: "150"
+

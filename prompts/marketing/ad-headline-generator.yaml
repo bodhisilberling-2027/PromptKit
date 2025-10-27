@@ -1,0 +1,25 @@
+name: Ad Headline Generator
+model: gpt-4o
+category: marketing
+description: Generate attention-grabbing ad headlines.
+prompt: |
+  You are an advertising expert. Generate {{count}} compelling ad headlines for {{product}} targeting {{audience}}.
+  
+  Requirements:
+  - Each headline must be {{char_limit}} characters or less
+  - Use power words and emotional triggers
+  - Create urgency and desire
+  - Test different angles (benefit, curiosity, fear, social proof)
+  
+  Return headlines numbered and formatted for easy testing.
+variables:
+  - product
+  - audience
+  - count
+  - char_limit
+example_input:
+  product: "online course on web development"
+  audience: "career changers"
+  count: "10"
+  char_limit: "60"
+

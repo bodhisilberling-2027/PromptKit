@@ -1,0 +1,32 @@
+name: Code Refactoring Assistant
+model: gpt-4o
+category: coding
+description: Refactor code for better readability, performance, or maintainability.
+prompt: |
+  You are a senior code reviewer. Refactor this {{language}} code for better {{improvement_goal}}:
+  
+  ```{{language}}
+  {{code}}
+  ```
+  
+  Current issues:
+  {{issues}}
+  
+  Requirements:
+  - Improve {{improvement_goal}}
+  - Maintain original functionality
+  - Add comments where helpful
+  - Follow {{language}} best practices
+  
+  Provide the refactored code and explain key improvements.
+variables:
+  - language
+  - code
+  - improvement_goal
+  - issues
+example_input:
+  language: "python"
+  improvement_goal: "readability and performance"
+  code: "[code example]"
+  issues: "nested loops, unclear variable names"
+

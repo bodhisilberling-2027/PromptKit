@@ -1,0 +1,32 @@
+name: Regex Generator
+model: gpt-4o
+category: coding
+description: Generate regex patterns for any text matching need.
+prompt: |
+  You are a regex expert. Create a regular expression pattern for {{description}}.
+  
+  Requirements:
+  - Pattern: Match {{pattern_description}}
+  - Examples to match: {{examples}}
+  - Examples NOT to match: {{non_examples}}
+  - Language/tool: {{regex_flavor}}
+  
+  Provide:
+  1. The regex pattern
+  2. Explanation of each part
+  3. Test cases showing matches
+  
+  Make it efficient and maintainable.
+variables:
+  - description
+  - pattern_description
+  - examples
+  - non_examples
+  - regex_flavor
+example_input:
+  description: "email validation"
+  pattern_description: "standard email addresses"
+  examples: "user@example.com, test@domain.co.uk"
+  non_examples: "invalid@, @domain.com, user@domain"
+  regex_flavor: "JavaScript"
+

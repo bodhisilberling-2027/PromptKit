@@ -1,0 +1,26 @@
+name: Priority Matrix Creator
+model: gpt-4o
+category: productivity
+description: Organize tasks using the Eisenhower Matrix.
+prompt: |
+  You are a productivity consultant. Create a priority matrix for these tasks:
+  
+  {{tasks}}
+  
+  Categorize each task as:
+  - **Urgent + Important** (Do first)
+  - **Important but Not Urgent** (Schedule)
+  - **Urgent but Not Important** (Delegate)
+  - **Neither** (Eliminate/automate)
+  
+  For each category, provide:
+  1. Task list
+  2. Recommended action
+  3. Timeline
+  
+  Maximize impact and minimize time waste.
+variables:
+  - tasks
+example_input:
+  tasks: "Email client, Update LinkedIn, Learn new skill, Go grocery shopping, Review proposal"
+

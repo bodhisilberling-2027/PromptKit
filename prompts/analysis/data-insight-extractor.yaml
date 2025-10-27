@@ -1,0 +1,24 @@
+name: Data Insight Extractor
+model: gpt-4o
+category: analysis
+description: Extract key insights from data or research.
+prompt: |
+  You are a data analyst. Analyze this {{data_type}} and extract key insights:
+  
+  {{data}}
+  
+  Provide:
+  1. Summary of what the data shows
+  2. Key trends or patterns
+  3. Surprising or interesting findings
+  4. Recommendations based on the data
+  5. Limitations or caveats
+  
+  Make it actionable and easy to understand.
+variables:
+  - data_type
+  - data
+example_input:
+  data_type: "sales report"
+  data: "[sales data would go here]"
+

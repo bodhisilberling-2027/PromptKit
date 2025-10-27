@@ -1,0 +1,25 @@
+name: Flashcard Creator
+model: gpt-4o
+category: education
+description: Generate flashcards for efficient memorization.
+prompt: |
+  You are a learning specialist. Create flashcards for studying {{topic}}.
+  
+  Format:
+  **Question:** [front]
+  **Answer:** [back]
+  
+  Create {{count}} flashcards covering:
+  - Key terms and definitions
+  - Important concepts
+  - Formulas/equations (if applicable)
+  - Historical events or dates
+  
+  Make them concise, clear, and memorable.
+variables:
+  - topic
+  - count
+example_input:
+  topic: "Spanish vocabulary - food terms"
+  count: "20"
+

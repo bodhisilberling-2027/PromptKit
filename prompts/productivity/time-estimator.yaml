@@ -1,0 +1,26 @@
+name: Time Estimator
+model: gpt-4o
+category: productivity
+description: Estimate time requirements for projects and tasks.
+prompt: |
+  You are a project manager. Estimate time for this project:
+  
+  Project: {{project_description}}
+  Scope: {{scope}}
+  Team size: {{team_size}}
+  Experience level: {{experience_level}}
+  
+  Provide:
+  1. Breakdown by phases/milestones
+  2. Time estimates for each phase
+  3. Buffer time for unexpected issues
+  4. Critical path analysis
+  5. Recommended approach
+  
+  Be realistic and account for complexity.
+variables:
+  - project_description
+  - scope
+  - team_size
+  - experience_level
+
